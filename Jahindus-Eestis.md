@@ -1,1 +1,0 @@
-Tere tulemast meie lehekülje vikile. Lehekülg on valminud seoses kursusega "Sissejuhatus Erialasse", kus oli tarvis teha Lehekülg omal valitud teemal.
