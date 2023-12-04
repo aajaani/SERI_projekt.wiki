@@ -10,4 +10,4 @@ Aaron Anders Jaani - Lehekülje idee ja tekstisisu; enamik HTML ja algne CSS kuj
 
 Kristjan Siim - Kõik loomade pildid; samuti JS, et pildi vajutamisel kuvab suurema pildi; Lehekülje päis, Samuti natuke CSS ja HTML
 
-Markus Logina - Pildid; kujundus
+Markus Logina - Illustratiivsed pildid; CSS-i edasiarendus; HTML muudatused; struktuuri kohendamine
